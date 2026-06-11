@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "dni": "28456789",
+    "nombre_completo": "Carlos Ríos",
+    "telefono": "345-4987654",
+    "email": "carlos.rios@dgama.com",
+    "comision_porcentaje": 3.0,
+    "fecha_ingreso": "2020-06-01",
+    "estado": "activo"
+  },
+  {
+    "id": 2,
+    "dni": "31234567",
+    "nombre_completo": "Laura Benítez",
+    "telefono": "345-4123987",
+    "email": "laura.benitez@dgama.com",
+    "comision_porcentaje": 2.5,
+    "fecha_ingreso": "2021-03-15",
+    "estado": "inactivo"
+  },
+  {
+    "id": 3,
+    "dni": "25678901",
+    "nombre_completo": "Miguel Acuña",
+    "telefono": "345-4567890",
+    "email": "miguel.acuna@dgama.com",
+    "comision_porcentaje": 3.5,
+    "fecha_ingreso": "2019-01-10",
+    "estado": "activo"
+  },
+  {
+    "id": 4,
+    "dni": "33456781",
+    "nombre_completo": "Valeria Sosa",
+    "telefono": "345-4321765",
+    "email": "valeria.sosa@dgama.com",
+    "comision_porcentaje": 2.0,
+    "fecha_ingreso": "2022-08-01",
+    "estado": "activo"
+  },
+  {
+    "id": 5,
+    "dni": "29876543",
+    "nombre_completo": "Diego Mansilla",
+    "telefono": "345-4654321",
+    "email": "diego.mansilla@dgama.com",
+    "comision_porcentaje": 3.0,
+    "fecha_ingreso": "2020-11-20",
+    "estado": "activo"
+  },
+  {
+    "id": 6,
+    "dni": "27345612",
+    "nombre_completo": "Natalia Ferreyra",
+    "telefono": "345-4789012",
+    "email": "natalia.ferreyra@dgama.com",
+    "comision_porcentaje": 2.5,
+    "fecha_ingreso": "2018-04-05",
+    "estado": "activo"
+  },
+  {
+    "id": 7,
+    "dni": "35123456",
+    "nombre_completo": "Sebastián Giménez",
+    "telefono": "345-4890123",
+    "email": "sebastian.gimenez@dgama.com",
+    "comision_porcentaje": 2.0,
+    "fecha_ingreso": "2023-02-14",
+    "estado": "activo"
+  },
+  {
+    "id": 8,
+    "dni": "30987654",
+    "nombre_completo": "Roxana Méndez",
+    "telefono": "345-4012345",
+    "email": "roxana.mendez@dgama.com",
+    "comision_porcentaje": 3.5,
+    "fecha_ingreso": "2017-09-30",
+    "estado": "activo"
+  },
+  {
+    "id": 9,
+    "dni": "26543210",
+    "nombre_completo": "Héctor Villalba",
+    "telefono": "345-4234567",
+    "email": "hector.villalba@dgama.com",
+    "comision_porcentaje": 4.0,
+    "fecha_ingreso": "2015-07-12",
+    "estado": "activo"
+  },
+  {
+    "id": 10,
+    "dni": "32109876",
+    "nombre_completo": "Florencia Páez",
+    "telefono": "345-4345678",
+    "email": "florencia.paez@dgama.com",
+    "comision_porcentaje": 2.5,
+    "fecha_ingreso": "2024-01-08",
+    "estado": "inactivo"
+  },
+  {
+    "id": 11,
+    "dni": "40162900",
+    "nombre_completo": "Moran Facunddo",
+    "telefono": "3454188394",
+    "email": "moran@gmail.com",
+    "comision_porcentaje": 3.3,
+    "fecha_ingreso": "2026-06-10",
+    "estado": "activo"
+  }
+]

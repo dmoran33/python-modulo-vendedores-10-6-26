@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "patente": "AB123CD",
+    "marca": "Chevrolet",
+    "modelo": "Corsa Classic",
+    "anio": 2014,
+    "kilometros": 120000,
+    "precio": 4500000,
+    "estado": "vendido",
+    "fecha_ingreso": "2026-01-10"
+  },
+  {
+    "id": 2,
+    "patente": "CD456EF",
+    "marca": "Ford",
+    "modelo": "Ka",
+    "anio": 2016,
+    "kilometros": 98000,
+    "precio": 5200000,
+    "estado": "vendido",
+    "fecha_ingreso": "2026-01-18"
+  },
+  {
+    "id": 3,
+    "patente": "EF789GH",
+    "marca": "Volkswagen",
+    "modelo": "Gol Trend",
+    "anio": 2018,
+    "kilometros": 75000,
+    "precio": 6800000,
+    "estado": "vendido",
+    "fecha_ingreso": "2026-01-25"
+  },
+  {
+    "id": 4,
+    "patente": "GH012IJ",
+    "marca": "Renault",
+    "modelo": "Logan",
+    "anio": 2017,
+    "kilometros": 88000,
+    "precio": 5900000,
+    "estado": "vendido",
+    "fecha_ingreso": "2026-02-03"
+  },
+  {
+    "id": 5,
+    "patente": "IJ345KL",
+    "marca": "Fiat",
+    "modelo": "Palio",
+    "anio": 2015,
+    "kilometros": 110000,
+    "precio": 4800000,
+    "estado": "vendido",
+    "fecha_ingreso": "2026-02-10"
+  },
+  {
+    "id": 6,
+    "patente": "KL678MN",
+    "marca": "Toyota",
+    "modelo": "Etios",
+    "anio": 2019,
+    "kilometros": 60000,
+    "precio": 7500000,
+    "estado": "vendido",
+    "fecha_ingreso": "2026-02-17"
+  },
+  {
+    "id": 7,
+    "patente": "MN901OP",
+    "marca": "Peugeot",
+    "modelo": "208",
+    "anio": 2020,
+    "kilometros": 45000,
+    "precio": 8900000,
+    "estado": "vendido",
+    "fecha_ingreso": "2026-02-24"
+  },
+  {
+    "id": 8,
+    "patente": "OP234QR",
+    "marca": "Chevrolet",
+    "modelo": "Cruze",
+    "anio": 2021,
+    "kilometros": 32000,
+    "precio": 11500000,
+    "estado": "vendido",
+    "fecha_ingreso": "2026-03-04"
+  },
+  {
+    "id": 9,
+    "patente": "QR567ST",
+    "marca": "Volkswagen",
+    "modelo": "Polo",
+    "anio": 2022,
+    "kilometros": 18000,
+    "precio": 13200000,
+    "estado": "vendido",
+    "fecha_ingreso": "2026-03-11"
+  },
+  {
+    "id": 10,
+    "patente": "ST890UV",
+    "marca": "Ford",
+    "modelo": "Ranger",
+    "anio": 2020,
+    "kilometros": 55000,
+    "precio": 18000000,
+    "estado": "vendido",
+    "fecha_ingreso": "2026-03-18"
+  },
+  {
+    "id": 11,
+    "patente": "UV123WX",
+    "marca": "Renault",
+    "modelo": "Sandero",
+    "anio": 2019,
+    "kilometros": 70000,
+    "precio": 6500000,
+    "estado": "reservado",
+    "fecha_ingreso": "2026-04-01"
+  },
+  {
+    "id": 12,
+    "patente": "WX456YZ",
+    "marca": "Fiat",
+    "modelo": "Cronos",
+    "anio": 2021,
+    "kilometros": 28000,
+    "precio": 9800000,
+    "estado": "disponible",
+    "fecha_ingreso": "2026-04-08"
+  },
+  {
+    "id": 13,
+    "patente": "YZ789AB",
+    "marca": "Toyota",
+    "modelo": "Hilux",
+    "anio": 2022,
+    "kilometros": 40000,
+    "precio": 22000000,
+    "estado": "disponible",
+    "fecha_ingreso": "2026-04-15"
+  },
+  {
+    "id": 14,
+    "patente": "BC012DE",
+    "marca": "Peugeot",
+    "modelo": "308",
+    "anio": 2020,
+    "kilometros": 51000,
+    "precio": 10500000,
+    "estado": "en_taller",
+    "fecha_ingreso": "2026-04-22"
+  },
+  {
+    "id": 15,
+    "patente": "DE345FG",
+    "marca": "Volkswagen",
+    "modelo": "Amarok",
+    "anio": 2021,
+    "kilometros": 38000,
+    "precio": 24500000,
+    "estado": "disponible",
+    "fecha_ingreso": "2026-05-02"
+  }
+]

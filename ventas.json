@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "id_auto": 1,
+    "id_cliente": 1,
+    "id_vendedor": 1,
+    "fecha_venta": "2026-02-05",
+    "precio_final": 4300000,
+    "forma_pago": "contado",
+    "estado_pago": "cobrado"
+  },
+  {
+    "id": 2,
+    "id_auto": 2,
+    "id_cliente": 2,
+    "id_vendedor": 2,
+    "fecha_venta": "2026-02-12",
+    "precio_final": 5000000,
+    "forma_pago": "financiado",
+    "estado_pago": "en_cuotas"
+  },
+  {
+    "id": 3,
+    "id_auto": 3,
+    "id_cliente": 3,
+    "id_vendedor": 3,
+    "fecha_venta": "2026-02-20",
+    "precio_final": 6600000,
+    "forma_pago": "contado",
+    "estado_pago": "cobrado"
+  },
+  {
+    "id": 4,
+    "id_auto": 4,
+    "id_cliente": 4,
+    "id_vendedor": 1,
+    "fecha_venta": "2026-03-01",
+    "precio_final": 5700000,
+    "forma_pago": "parte_de_pago",
+    "estado_pago": "cobrado"
+  },
+  {
+    "id": 5,
+    "id_auto": 5,
+    "id_cliente": 5,
+    "id_vendedor": 4,
+    "fecha_venta": "2026-03-08",
+    "precio_final": 4600000,
+    "forma_pago": "financiado",
+    "estado_pago": "en_cuotas"
+  },
+  {
+    "id": 6,
+    "id_auto": 6,
+    "id_cliente": 6,
+    "id_vendedor": 5,
+    "fecha_venta": "2026-03-15",
+    "precio_final": 7300000,
+    "forma_pago": "contado",
+    "estado_pago": "cobrado"
+  },
+  {
+    "id": 7,
+    "id_auto": 7,
+    "id_cliente": 7,
+    "id_vendedor": 6,
+    "fecha_venta": "2026-03-22",
+    "precio_final": 8700000,
+    "forma_pago": "financiado",
+    "estado_pago": "pendiente"
+  },
+  {
+    "id": 8,
+    "id_auto": 8,
+    "id_cliente": 8,
+    "id_vendedor": 7,
+    "fecha_venta": "2026-04-05",
+    "precio_final": 11000000,
+    "forma_pago": "contado",
+    "estado_pago": "cobrado"
+  },
+  {
+    "id": 9,
+    "id_auto": 9,
+    "id_cliente": 9,
+    "id_vendedor": 8,
+    "fecha_venta": "2026-04-18",
+    "precio_final": 12800000,
+    "forma_pago": "financiado",
+    "estado_pago": "en_cuotas"
+  },
+  {
+    "id": 10,
+    "id_auto": 10,
+    "id_cliente": 10,
+    "id_vendedor": 9,
+    "fecha_venta": "2026-05-02",
+    "precio_final": 17500000,
+    "forma_pago": "parte_de_pago",
+    "estado_pago": "cobrado"
+  }
+]
